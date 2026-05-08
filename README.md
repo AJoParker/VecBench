@@ -209,4 +209,4 @@ vecbench/
 
 ## Built by
 
-Joel Parker · [Parker Software LLC](https://parkersoftware.llc) · [@AJoParker](https://github.com/AJoParker)
+Joel Parker · [Parker AI Software LLC](https://parkeraisoftware.com) · [@AJoParker](https://github.com/AJoParker)
