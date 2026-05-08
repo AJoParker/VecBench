@@ -1,0 +1,43 @@
+[project]
+name = "vecbench"
+version = "1.0.0"
+description = "Semantic search benchmark comparing FAISS, Weaviate, and Pinecone over federal job postings"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Joel Parker", email = "joel@parkersoftware.llc" }
+]
+keywords = ["vector-database", "semantic-search", "faiss", "weaviate", "pinecone", "embeddings", "rag"]
+
+dependencies = [
+    "sentence-transformers==3.4.1",
+    "faiss-cpu==1.13.2",
+    "weaviate-client==4.11.3",
+    "pinecone==6.0.0",
+    "requests==2.32.3",
+    "numpy==2.2.4",
+    "tqdm==4.67.1",
+    "rich==13.9.4",
+    "python-dotenv==1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "notebook",
+    "ipykernel",
+    "pytest",
+]
+
+[project.scripts]
+vecbench-search    = "search:main"
+vecbench-benchmark = "benchmark:main"
+vecbench-fetch     = "data.fetch_jobs:main"
+vecbench-embed     = "embeddings.embed:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backends", "embeddings", "data"]

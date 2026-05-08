@@ -1,0 +1,25 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Data artifacts (generated at runtime — don't commit)
+data/jobs.json
+data/embeddings.npy
+data/job_ids.json
+data/faiss.index
+
+# Benchmark outputs
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python packaging
+dist/
+build/
+*.egg-info/

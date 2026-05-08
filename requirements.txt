@@ -1,0 +1,10 @@
+sentence-transformers==3.4.1
+faiss-cpu==1.13.2
+weaviate-client==4.11.3
+pinecone==6.0.0
+requests==2.32.3
+numpy==2.2.4
+tqdm==4.67.1
+rich==13.9.4
+python-dotenv==1.0.1
+gradio>=4.0.0                   # Web UI for interactive search
